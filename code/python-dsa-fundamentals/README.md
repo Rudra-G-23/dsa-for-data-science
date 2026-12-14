@@ -4,12 +4,15 @@ Open `00_START_HERE.ipynb` for the course index. There are 19 lesson notebooks, 
 
 ## Run locally
 
+From the repository root, create the Python 3.13 environment and install the notebook kernel:
+
 ```bash
-python -m pip install jupyterlab
-jupyter lab
+uv sync
 ```
 
-Python 3.10+; built-in `frozendict` requires 3.15+. The lessons use standard library only. Keep the `lessons/` and `practice/` folders together for relative links. No code relies on the output from another notebook.
+Open the repository root in VS Code. In a notebook, choose **Select Kernel > Python Environments > .venv (Python 3.13)**. If VS Code remembers an older interpreter, use **Python: Select Interpreter** and select `.venv/bin/python`, then select the notebook kernel again.
+
+The project uses Python 3.13. Built-in `frozendict` requires Python 3.15 and is guarded in the notebooks. Keep the `lessons/` and `practice/` folders together for relative links. No code relies on the output from another notebook.
 
 ## Contents
 

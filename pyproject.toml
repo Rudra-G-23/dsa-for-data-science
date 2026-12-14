@@ -5,5 +5,6 @@ description = "DSA for Data Science"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "ipykernel>=7.4.0",
     "ruff>=0.16.7",
 ]
