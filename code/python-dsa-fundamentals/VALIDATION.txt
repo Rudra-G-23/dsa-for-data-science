@@ -1,0 +1,44 @@
+Python 3.13.5
+All 39 notebooks pass nbformat validation and code-cell execution in isolated namespaces.
+Native frozendict branch not exercised on Python <3.15.
+Practice placeholders checked: each untouched exercise reports Not attempted yet.
+
+00_START_HERE.ipynb: 1 code cells
+lessons/01_types_and_variables.ipynb: 6 code cells
+lessons/02_operators.ipynb: 6 code cells
+lessons/03_lists.ipynb: 6 code cells
+lessons/04_tuples.ipynb: 6 code cells
+lessons/05_strings.ipynb: 6 code cells
+lessons/06_dictionaries.ipynb: 6 code cells
+lessons/07_sets.ipynb: 6 code cells
+lessons/08_frozensets.ipynb: 5 code cells
+lessons/09_frozen_dictionaries.ipynb: 6 code cells
+lessons/10_container_comparison.ipynb: 7 code cells
+lessons/11_conditionals.ipynb: 6 code cells
+lessons/12_for_and_range.ipynb: 6 code cells
+lessons/13_while_loops.ipynb: 6 code cells
+lessons/14_loop_control_and_nested.ipynb: 6 code cells
+lessons/15_comprehensions.ipynb: 6 code cells
+lessons/16_functions.ipynb: 6 code cells
+lessons/17_standard_collections.ipynb: 6 code cells
+lessons/18_bytes_and_bytearray.ipynb: 5 code cells
+lessons/19_arrays.ipynb: 5 code cells
+practice/01_types_and_variables_practice.ipynb: 7 code cells
+practice/02_operators_practice.ipynb: 8 code cells
+practice/03_lists_practice.ipynb: 8 code cells
+practice/04_tuples_practice.ipynb: 7 code cells
+practice/05_strings_practice.ipynb: 8 code cells
+practice/06_dictionaries_practice.ipynb: 8 code cells
+practice/07_sets_practice.ipynb: 8 code cells
+practice/08_frozensets_practice.ipynb: 7 code cells
+practice/09_frozen_dictionaries_practice.ipynb: 9 code cells
+practice/10_container_comparison_practice.ipynb: 8 code cells
+practice/11_conditionals_practice.ipynb: 7 code cells
+practice/12_for_and_range_practice.ipynb: 8 code cells
+practice/13_while_loops_practice.ipynb: 7 code cells
+practice/14_loop_control_and_nested_practice.ipynb: 7 code cells
+practice/15_comprehensions_practice.ipynb: 8 code cells
+practice/16_functions_practice.ipynb: 7 code cells
+practice/17_standard_collections_practice.ipynb: 7 code cells
+practice/18_bytes_and_bytearray_practice.ipynb: 7 code cells
+practice/19_arrays_practice.ipynb: 7 code cells
